@@ -6,6 +6,19 @@
 
 Este perfil reúne projetos acadêmicos, ferramentas pessoais e iniciativas em planejamento ou desenvolvimento. Nem todos estão concluídos: cada repositório apresenta seu próprio estágio de evolução.
 
+<!-- AUTO-PROFILE:START -->
+## 📊 Painel do GitHub
+
+<p align="center"><img src="./profile/stats.svg" alt="Estatísticas do GitHub" width="100%"/></p>
+
+<p align="center"><img src="./profile/languages.svg" alt="Distribuição de linguagens" width="100%"/></p>
+
+### 🧩 Repositórios com atividade recente
+
+_O painel será preenchido automaticamente na primeira execução do GitHub Actions._
+
+<!-- AUTO-PROFILE:END -->
+
 ## 🚀 Áreas de interesse
 
 - Desenvolvimento de aplicações web e ferramentas locais
