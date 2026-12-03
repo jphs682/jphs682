@@ -103,7 +103,7 @@ def main():
         START,
         "## 📊 Painel do GitHub",
         "",
-        '<p align="center"><img src="./profile/stats.svg" alt="Estatísticas do GitHub" width="100%"/></p>' % (),
+        '<p align="center"><img src="./profile/stats.svg" alt="Estatísticas do GitHub" width="100%"/></p>',
     ]
     if languages:
         lines += ['', '<p align="center"><img src="./profile/languages.svg" alt="Distribuição de linguagens" width="100%"/></p>']
