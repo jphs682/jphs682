@@ -15,6 +15,16 @@ START = "<!-- AUTO-PROFILE:START -->"
 END = "<!-- AUTO-PROFILE:END -->"
 API = "https://api.github.com"
 
+# Descrições curtas para repositórios que ainda não possuem descrição no GitHub.
+PROJECT_DESCRIPTIONS = {
+    "IPE": "Plataforma acadêmica para organizar oportunidades de iniciação, pesquisa e extensão.",
+    "Carteira": "Ferramenta local para preparar e gerar carteirinhas de associados.",
+    "ProjetoWeb2UnidadeII": "Plataforma de recomendações literárias para descobrir livros e explorar títulos.",
+    "jphs.github.io-web": "Blog pessoal sobre Linux, programação, sistemas e tecnologia.",
+    "Arvore": "Mapa interativo de uma proposta pedagógica para ensinar estruturas de dados no ensino médio.",
+    "gestao_associacao": "Sistema para organizar associados, filiações e contribuições de associações comunitárias."
+}
+
 def api_get(path):
     headers = {
         "Accept": "application/vnd.github+json",
@@ -113,7 +123,7 @@ def main():
         for repo in repos[:8]:
             name = repo["name"]
             url = repo.get("html_url", "https://github.com/%s/%s" % (USERNAME, name))
-            desc = (repo.get("description") or "Sem descrição cadastrada").replace("|", "\\|").replace("\n", " ")
+            desc = (repo.get("description") or PROJECT_DESCRIPTIONS.get(name) or "Projeto em desenvolvimento.").replace("|", "\\|").replace("\n", " ")
             if len(desc) > 85:
                 desc = desc[:82] + "..."
             lang = repo.get("language") or "—"
