@@ -32,7 +32,7 @@ def svg_card(title, rows, width=760, height=190):
     bg, panel, text, muted, accent = "#0d1117", "#161b22", "#e6edf3", "#8b949e", "#58a6ff"
     parts = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="%s" height="%s" viewBox="0 0 %s %s">' % (width, height, width, height),
-        '<rect width="100%" height="100%" rx="16" fill="%s"/>' % bg,
+        '<rect width="100%%" height="100%%" rx="16" fill="%s"/>' % bg,
         '<text x="28" y="38" fill="%s" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">%s</text>' % (text, html.escape(title)),
     ]
     count = len(rows)
