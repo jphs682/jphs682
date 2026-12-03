@@ -2,67 +2,86 @@
 
 🎓 Estudante de **Licenciatura em Computação no Instituto Federal de Pernambuco (IFPE) — Campus Afogados da Ingazeira**.
 
-💻 Interessado em desenvolvimento de software, educação, tecnologias livres e soluções que possam contribuir com a comunidade.
+💻 Tenho interesse em desenvolvimento de software, educação, Linux, segurança da informação e tecnologias livres. Utilizo meus projetos para transformar problemas reais e ideias acadêmicas em soluções, documentando decisões, aprendizados e etapas de desenvolvimento.
 
-Este perfil reúne projetos acadêmicos, experimentos, estudos e aplicações desenvolvidas ao longo da minha formação. Mais do que armazenar códigos, busco registrar meu processo de aprendizagem: os problemas encontrados, as soluções construídas e os conhecimentos adquiridos.
+Este perfil reúne projetos acadêmicos, ferramentas pessoais e iniciativas em planejamento ou desenvolvimento. Nem todos estão concluídos: cada repositório apresenta seu próprio estágio de evolução.
 
 ## 🚀 Áreas de interesse
 
-- Desenvolvimento de software
-- Programação orientada a objetos
-- Estruturas de dados e algoritmos
-- Desenvolvimento Web
-- Linux e software livre
+- Desenvolvimento de aplicações web e ferramentas locais
+- Programação orientada a objetos e modelagem de dados
+- Banco de dados e desenvolvimento backend
+- Linux, automação e administração de sistemas
+- Segurança de aplicações e proteção de dados
 - Educação e tecnologia
 
 ## 🛠️ Tecnologias e ferramentas
 
-- **Linguagens:** Java, Python, JavaScript, HTML e CSS
-- **Desenvolvimento:** Programação Orientada a Objetos e Desenvolvimento Web
-- **Ferramentas:** Git, GitHub, Linux e Vim
-- **Documentação:** Markdown e diagramas
+- **Linguagens:** Java, Python, JavaScript, HTML, CSS e Bash
+- **Backend e web:** Spring Boot, Spring Security e desenvolvimento web
+- **Dados:** PostgreSQL, SQL e modelagem relacional
+- **Ferramentas:** Git, GitHub, Linux, Vim e VirtualBox
+- **Documentação:** Markdown e Mermaid
+- **Outros:** LaTeX e automação por scripts
 
 ## 📌 Projetos em destaque
 
-### [IPE — Iniciação, Pesquisa e Extensão](https://github.com/jphs682/IPE)
-Projeto acadêmico voltado à proposta de uma plataforma para apoiar atividades de iniciação, pesquisa e extensão.
+### Aplicações e sistemas
 
-### [Gestão de Associação](https://github.com/jphs682/gestao_associacao)
-Projeto desenvolvido no contexto de uma proposta de extensão, com foco na gestão de associados, períodos de filiação e contribuições financeiras.
+#### [Gestão de Associação](https://github.com/jphs682/gestao_associacao)
+Sistema voltado à organização da vida associativa, com cadastro de associados, histórico de filiação, registro de contribuições e relatórios. O projeto considera requisitos de segurança, integridade e preservação do histórico.
 
-### [Desafio](https://github.com/jphs682/desafio)
-Projeto de jogo de lógica e validação de senhas, desenvolvido com JavaScript, com testes automatizados e integração contínua.
+#### [Carteira — geração local de carteirinhas](https://github.com/jphs682/Carteira)
+Ferramenta de uso local e individual para preparar e gerar carteirinhas. A proposta é manter dados, fotos e arquivos gerados fora do repositório, com atenção à privacidade e à segurança do ambiente.
 
-### [Vim Configuration](https://github.com/jphs682/vimrc)
-Configuração pessoal do Vim, com foco em simplicidade, produtividade e utilização em ambientes Linux.
+#### [Radar de Notícias](https://github.com/jphs682/rada_noticia)
+Projeto de uma aplicação web para agregar e monitorar notícias de diferentes fontes, com acompanhamento por palavras-chave, favoritos e alertas. Está na etapa de planejamento e documentação, incluindo a integração inicial prevista com a NewsData.io.
 
-### [Diário de um Computador](https://github.com/jphs682/jphs.github.io-web)
-Espaço de registros e reflexões sobre Linux, programação, código aberto, segurança e tecnologia.
+#### [Vira Página](https://github.com/jphs682/ProjetoWeb2UnidadeII)
+Plataforma de recomendações literárias com apresentação editorial e uma vitrine visual inspirada em e-commerce. A proposta é ajudar leitores a descobrir livros, sem funcionar como uma loja ou sistema de vendas.
 
-### [Gestão de Carteirinhas — POO](https://github.com/jphs682/poo)
+### Educação e projetos acadêmicos
+
+#### [Linux Learning Lab](https://github.com/jphs682/linux-learning-lab)
+Proposta de laboratório virtual com Linux para o ensino prático de comandos de terminal e administração básica de sistemas. Planeja utilizar máquinas virtuais independentes, atividades progressivas e ferramentas de acompanhamento e recuperação do ambiente.
+
+#### [IPE — Iniciação, Pesquisa e Extensão](https://github.com/jphs682/IPE)
+Projeto acadêmico de uma plataforma para organizar oportunidades de monitoria e pesquisa, inscrições de estudantes e classificação de candidatos. Desenvolvido como prática de Programação Orientada a Objetos com Java.
+
+#### [Gestão de Carteirinhas — POO](https://github.com/jphs682/poo)
 Projeto acadêmico desenvolvido para praticar conceitos de Programação Orientada a Objetos com Java.
 
-## 📚 Minha trajetória acadêmica
+#### [Desafio](https://github.com/jphs682/desafio)
+Projeto de jogo de lógica e validação de senhas, desenvolvido com JavaScript, com testes automatizados e integração contínua.
 
-Minha formação em Licenciatura em Computação envolve o estudo de diferentes áreas da computação, desde os fundamentos da programação até o desenvolvimento de aplicações.
+### Ferramentas e registros pessoais
 
-Procuro organizar meus estudos e projetos de maneira que seja possível acompanhar minha evolução ao longo da graduação.
+#### [Vim Configuration](https://github.com/jphs682/vimrc)
+Configuração pessoal do Vim, com foco em simplicidade, produtividade e utilização em ambientes Linux.
 
-Entre os conteúdos estudados estão:
+#### [Diário de um Computador](https://github.com/jphs682/jphs.github.io-web)
+Espaço de registros e reflexões sobre Linux, programação, código aberto, segurança e tecnologia.
 
-- Lógica de programação;
-- Algoritmos e estruturas de dados;
-- Programação com Python;
+## 📚 Formação e aprendizagem
+
+Minha formação em Licenciatura em Computação envolve fundamentos da programação, desenvolvimento de software, educação e administração de sistemas. Tenho buscado aplicar os conteúdos estudados em projetos práticos, desde exercícios acadêmicos até ferramentas voltadas a necessidades concretas.
+
+Entre os temas que estudo e pratico estão:
+
+- Lógica de programação, algoritmos e estruturas de dados;
 - Programação Orientada a Objetos com Java;
-- Desenvolvimento Web;
-- Git, GitHub e ambientes Linux.
+- Desenvolvimento web e backend;
+- SQL, bancos de dados e modelagem de sistemas;
+- Git e GitHub;
+- Linux, terminal e automação;
+- Segurança e documentação de software.
 
 ## 🎯 Objetivo
 
-Continuar aprendendo, desenvolvendo projetos e construindo soluções tecnológicas. Quero que este perfil seja também um registro da minha trajetória: um espaço onde seja possível observar minha evolução como estudante, futuro educador e desenvolvedor.
+Continuar aprendendo, desenvolver soluções úteis e aprimorar minha prática como estudante, futuro educador e desenvolvedor. Procuro manter os projetos organizados e documentados, deixando claro o que já foi implementado, o que está em desenvolvimento e quais etapas ainda estão planejadas.
 
 ---
 
-*Cada repositório representa uma etapa de aprendizado. Nem todos os projetos estão finalizados, mas todos fazem parte do processo.*
+*Cada repositório representa uma etapa de aprendizado e construção. A evolução dos projetos faz parte da minha trajetória.*
 
 📍 Pernambuco, Brasil.
