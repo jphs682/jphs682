@@ -17,6 +17,7 @@ Este perfil reúne projetos acadêmicos, ferramentas pessoais e iniciativas em p
 
 | Projeto | Descrição | Linguagem | ⭐ | Atualizado |
 |---|---|---:|---:|---|
+| [desafio](https://github.com/jphs682/desafio) | Projeto em desenvolvimento. | JavaScript | 0 | 2026-12-14 |
 | [linux-learning-lab](https://github.com/jphs682/linux-learning-lab) | Laboratório virtual interativo para ensino prático de comandos e administração bás... | — | 0 | 2026-12-13 |
 | [IPE](https://github.com/jphs682/IPE) | Plataforma acadêmica para organizar oportunidades de iniciação, pesquisa e extensão. | Java | 0 | 2026-12-11 |
 | [rada_noticia](https://github.com/jphs682/rada_noticia) | Agregador/Monitor de noticias.  | — | 0 | 2026-12-07 |
@@ -24,9 +25,8 @@ Este perfil reúne projetos acadêmicos, ferramentas pessoais e iniciativas em p
 | [ProjetoWeb2UnidadeII](https://github.com/jphs682/ProjetoWeb2UnidadeII) | Plataforma de recomendações literárias para descobrir livros e explorar títulos. | HTML | 0 | 2026-11-29 |
 | [jphs.github.io-web](https://github.com/jphs682/jphs.github.io-web) | Blog pessoal sobre Linux, programação, sistemas e tecnologia.  | CSS | 0 | 2026-11-24 |
 | [Arvore](https://github.com/jphs682/Arvore) | Mapa interativo de uma proposta pedagógica para ensinar estruturas de dados no ens... | CSS | 0 | 2026-11-18 |
-| [gestao_associacao](https://github.com/jphs682/gestao_associacao) | Sistema para organizar associados, filiações e contribuições de associações comuni... | — | 0 | 2026-11-01 |
 
-<sub>Atualizado automaticamente em 13/12/2026 às 17:59 UTC por GitHub Actions.</sub>
+<sub>Atualizado automaticamente em 14/12/2026 às 19:38 UTC por GitHub Actions.</sub>
 <!-- AUTO-PROFILE:END -->
 
 ## 🚀 Áreas de interesse
