@@ -1,3 +1,5 @@
+<p align="center"><img src="./assets/jp-cybertech-banner.svg" alt="JP — João Paulo | Tecnologia, Educação e Desenvolvimento" width="100%"/></p>
+
 # Olá! Eu sou João Paulo 👋
 
 🎓 Estudante de **Licenciatura em Computação no Instituto Federal de Pernambuco (IFPE) — Campus Afogados da Ingazeira**.
