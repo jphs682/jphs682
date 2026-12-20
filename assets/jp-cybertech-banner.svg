@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440" role="img" aria-labelledby="title desc">
+<title id="title">JP — João Paulo | Cyber Tech</title><desc id="desc">Identidade visual tecnológica em azul, ciano e violeta.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050b19"/><stop offset=".55" stop-color="#0b1730"/><stop offset="1" stop-color="#100b2a"/></linearGradient>
+ <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22d3ee"/><stop offset=".55" stop-color="#2684ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#1d4b7a" stroke-opacity=".24" stroke-width="1"/></pattern>
+</defs>
+<rect width="1600" height="440" rx="26" fill="url(#bg)"/><rect width="1600" height="440" rx="26" fill="url(#grid)"/>
+<g fill="none" stroke="url(#neon)" stroke-width="3" opacity=".78">
+ <path d="M0 80H190L240 30H420M0 130H130L190 190H360M0 350H180L220 390H470M1600 75H1450L1400 25H1190M1600 145H1490L1430 205H1270M1600 360H1430L1380 410H1170"/>
+ <path d="M80 0V44L120 84H180M1520 0V52L1480 92H1420"/>
+</g>
+<g fill="#38bdf8"><circle cx="190" cy="30" r="5"/><circle cx="360" cy="190" r="5"/><circle cx="220" cy="390" r="5"/><circle cx="1400" cy="25" r="5"/><circle cx="1270" cy="205" r="5"/><circle cx="1380" cy="410" r="5"/></g>
+<g transform="translate(160 90)">
+ <circle cx="120" cy="120" r="104" fill="#071426" stroke="url(#neon)" stroke-width="5"/>
+ <circle cx="120" cy="120" r="88" fill="none" stroke="#1e5b9a" stroke-width="1.5" opacity=".7"/>
+ <path d="M63 158L108 70H151L128 111H183L161 158H117L139 122H91Z" fill="url(#neon)" filter="url(#glow)"/>
+ <path d="M151 70H191L165 111H126L149 158H108L91 122H139Z" fill="#e8f6ff" opacity=".95"/>
+ <path d="M42 177C93 205 171 193 203 139" fill="none" stroke="#a855f7" stroke-width="4" stroke-linecap="round"/>
+</g>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+ <text x="500" y="155" fill="#eaf4ff" font-size="66" font-weight="750" letter-spacing="2">JOÃO PAULO</text>
+ <rect x="502" y="184" width="590" height="4" rx="2" fill="url(#neon)" filter="url(#glow)"/>
+ <text x="505" y="244" fill="#67e8f9" font-size="25" letter-spacing="5" font-weight="600">TECNOLOGIA  •  EDUCAÇÃO  •  DESENVOLVIMENTO</text>
+ <text x="505" y="310" fill="#dbeafe" font-size="29" font-weight="500">Código. Conhecimento. Impacto.</text>
+ <text x="505" y="360" fill="#8ba7c8" font-size="19" letter-spacing="2">LICENCIATURA EM COMPUTAÇÃO  |  IFPE</text>
+</g>
+<g transform="translate(1300 275)" fill="none" stroke="url(#neon)" stroke-width="5" opacity=".9"><path d="M0 0L-25 24L0 48M55 0L80 24L55 48M42 -8L15 58"/></g>
+<path d="M40 420H1560" stroke="url(#neon)" stroke-width="2" opacity=".7"/>
+</svg>
