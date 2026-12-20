@@ -16,7 +16,7 @@ Este perfil reúne projetos acadêmicos, ferramentas pessoais e iniciativas em p
 ### 🧩 Repositórios com atividade recente
 
 | Projeto | Descrição | Linguagem | ⭐ | Atualizado |
-|---|---|---:|---:|---|
+|---|---|---:|---:|---:|
 | [gestao_associacao](https://github.com/jphs682/gestao_associacao) | Sistema para organizar associados, filiações e contribuições de associações comuni... | — | 0 | 2026-12-18 |
 | [LabLinux](https://github.com/jphs682/LabLinux) | Laboratório virtual interativo para ensino prático de comandos e administração bás... | Shell | 0 | 2026-12-16 |
 | [desafio](https://github.com/jphs682/desafio) | Projeto em desenvolvimento. | JavaScript | 0 | 2026-12-15 |
@@ -49,7 +49,9 @@ Este perfil reúne projetos acadêmicos, ferramentas pessoais e iniciativas em p
 
 ## 📌 Projetos em destaque
 
-### Aplicações e sistemas
+Organizei esta seleção para apresentar diferentes frentes do meu trabalho: sistemas, projetos acadêmicos, educação e ferramentas pessoais. A lista não representa uma classificação; cada projeto está em uma etapa própria.
+
+### Aplicações e soluções práticas
 
 #### [Gestão de Associação](https://github.com/jphs682/gestao_associacao)
 Sistema voltado à organização da vida associativa, com cadastro de associados, histórico de filiação, registro de contribuições e relatórios. O projeto considera requisitos de segurança, integridade e preservação do histórico.
@@ -60,22 +62,19 @@ Ferramenta de uso local e individual para preparar e gerar carteirinhas. A propo
 #### [Radar de Notícias](https://github.com/jphs682/rada_noticia)
 Projeto de uma aplicação web para agregar e monitorar notícias de diferentes fontes, com acompanhamento por palavras-chave, favoritos e alertas. Está na etapa de planejamento e documentação, incluindo a integração inicial prevista com a NewsData.io.
 
-#### [Vira Página](https://github.com/jphs682/ProjetoWeb2UnidadeII)
-Plataforma de recomendações literárias com apresentação editorial e uma vitrine visual inspirada em e-commerce. A proposta é ajudar leitores a descobrir livros, sem funcionar como uma loja ou sistema de vendas.
-
 ### Educação e projetos acadêmicos
 
 #### [Linux Learning Lab](https://github.com/jphs682/linux-learning-lab)
 Proposta de laboratório virtual com Linux para o ensino prático de comandos de terminal e administração básica de sistemas. Planeja utilizar máquinas virtuais independentes, atividades progressivas e ferramentas de acompanhamento e recuperação do ambiente.
-
-#### [IPE — Iniciação, Pesquisa e Extensão](https://github.com/jphs682/IPE)
-Projeto acadêmico de uma plataforma para organizar oportunidades de monitoria e pesquisa, inscrições de estudantes e classificação de candidatos. Desenvolvido como prática de Programação Orientada a Objetos com Java.
 
 #### [Gestão de Carteirinhas — POO](https://github.com/jphs682/poo)
 Projeto acadêmico desenvolvido para praticar conceitos de Programação Orientada a Objetos com Java.
 
 #### [Desafio](https://github.com/jphs682/desafio)
 Projeto de jogo de lógica e validação de senhas, desenvolvido com JavaScript, com testes automatizados e integração contínua.
+
+#### [Vira Página](https://github.com/jphs682/ProjetoWeb2UnidadeII)
+Plataforma de recomendações literárias com apresentação editorial e uma vitrine visual inspirada em e-commerce. A proposta é ajudar leitores a descobrir livros, sem funcionar como uma loja ou sistema de vendas.
 
 ### Ferramentas e registros pessoais
 
