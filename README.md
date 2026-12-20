@@ -16,8 +16,8 @@ Este perfil reúne projetos acadêmicos, ferramentas pessoais e iniciativas em p
 ### 🧩 Repositórios com atividade recente
 
 | Projeto | Descrição | Linguagem | ⭐ | Atualizado |
-|---|---|---:|---:|---:|
-| [gestao_associacao](https://github.com/jphs682/gestao_associacao) | Sistema para organizar associados, filiações e contribuições de associações comuni... | — | 0 | 2026-12-18 |
+|---|---|---:|---:|---|
+| [gestao_associacao](https://github.com/jphs682/gestao_associacao) | Sistema para organizar associados, filiações e contribuições de associações comuni... | — | 0 | 2026-12-19 |
 | [LabLinux](https://github.com/jphs682/LabLinux) | Laboratório virtual interativo para ensino prático de comandos e administração bás... | Shell | 0 | 2026-12-16 |
 | [desafio](https://github.com/jphs682/desafio) | Projeto em desenvolvimento. | JavaScript | 0 | 2026-12-15 |
 | [IPE](https://github.com/jphs682/IPE) | Plataforma acadêmica para organizar oportunidades de iniciação, pesquisa e extensão. | Java | 0 | 2026-12-11 |
@@ -26,7 +26,7 @@ Este perfil reúne projetos acadêmicos, ferramentas pessoais e iniciativas em p
 | [ProjetoWeb2UnidadeII](https://github.com/jphs682/ProjetoWeb2UnidadeII) | Plataforma de recomendações literárias para descobrir livros e explorar títulos. | HTML | 0 | 2026-11-29 |
 | [jphs.github.io-web](https://github.com/jphs682/jphs.github.io-web) | Blog pessoal sobre Linux, programação, sistemas e tecnologia.  | CSS | 0 | 2026-11-24 |
 
-<sub>Atualizado automaticamente em 19/12/2026 às 09:25 UTC por GitHub Actions.</sub>
+<sub>Atualizado automaticamente em 20/12/2026 às 09:32 UTC por GitHub Actions.</sub>
 <!-- AUTO-PROFILE:END -->
 
 ## 🚀 Áreas de interesse
