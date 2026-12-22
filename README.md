@@ -38,7 +38,7 @@ Utilizo meus projetos para transformar problemas reais e ideias acadêmicas em s
 
 | Projeto | Descrição | Linguagem | ⭐ | Atualizado |
 |---|---|---:|---:|---|
-| [jphs.github.io-web](https://github.com/jphs682/jphs.github.io-web) | Blog pessoal sobre Linux, programação, sistemas e tecnologia.  | CSS | 0 | 2026-12-21 |
+| [jphs.github.io-web](https://github.com/jphs682/jphs.github.io-web) | Blog pessoal sobre Linux, programação, sistemas e tecnologia.  | CSS | 0 | 2026-12-22 |
 | [Carteira](https://github.com/jphs682/Carteira) | Ferramenta local para preparar e gerar carteirinhas de associados. | Python | 0 | 2026-12-20 |
 | [LabLinux](https://github.com/jphs682/LabLinux) | Laboratório virtual interativo para ensino prático de comandos e administração bás... | Shell | 0 | 2026-12-20 |
 | [ProjetoWeb2UnidadeII](https://github.com/jphs682/ProjetoWeb2UnidadeII) | Plataforma de recomendações literárias para descobrir livros e explorar títulos. | HTML | 0 | 2026-12-20 |
@@ -47,7 +47,7 @@ Utilizo meus projetos para transformar problemas reais e ideias acadêmicas em s
 | [desafio](https://github.com/jphs682/desafio) | Projeto em desenvolvimento. | JavaScript | 0 | 2026-12-20 |
 | [GRUPO-2---Disciplina](https://github.com/jphs682/GRUPO-2---Disciplina) | Projeto em desenvolvimento. | Java | 0 | 2026-12-20 |
 
-<sub>Atualizado automaticamente em 21/12/2026 às 10:52 UTC por GitHub Actions.</sub>
+<sub>Atualizado automaticamente em 22/12/2026 às 10:28 UTC por GitHub Actions.</sub>
 <!-- AUTO-PROFILE:END -->
 
 ## 🚀 Projetos
