@@ -38,6 +38,7 @@ Utilizo meus projetos para transformar problemas reais e ideias acadêmicas em s
 
 | Projeto | Descrição | Linguagem | ⭐ | Atualizado |
 |---|---|---:|---:|---|
+| [SMGH](https://github.com/jphs682/SMGH) | Sistema de mapeamento geográfico e gestão de hidrômetros, voltado à organização de... | — | 0 | 2027-01-01 |
 | [LabLinux](https://github.com/jphs682/LabLinux) | Laboratório virtual interativo para ensino prático de comandos e administração bás... | Shell | 0 | 2026-12-30 |
 | [jphs.github.io-web](https://github.com/jphs682/jphs.github.io-web) | Blog pessoal sobre Linux, programação, sistemas e tecnologia.  | CSS | 0 | 2026-12-22 |
 | [Carteira](https://github.com/jphs682/Carteira) | Ferramenta local para preparar e gerar carteirinhas de associados. | Python | 0 | 2026-12-20 |
@@ -45,9 +46,8 @@ Utilizo meus projetos para transformar problemas reais e ideias acadêmicas em s
 | [Arvore](https://github.com/jphs682/Arvore) | Mapa interativo de uma proposta pedagógica para ensinar estruturas de dados no ens... | CSS | 0 | 2026-12-20 |
 | [IPE](https://github.com/jphs682/IPE) | Plataforma acadêmica para organizar oportunidades de iniciação, pesquisa e extensão. | Java | 0 | 2026-12-20 |
 | [desafio](https://github.com/jphs682/desafio) | Projeto em desenvolvimento. | JavaScript | 0 | 2026-12-20 |
-| [GRUPO-2---Disciplina](https://github.com/jphs682/GRUPO-2---Disciplina) | Projeto em desenvolvimento. | Java | 0 | 2026-12-20 |
 
-<sub>Atualizado automaticamente em 31/12/2026 às 11:15 UTC por GitHub Actions.</sub>
+<sub>Atualizado automaticamente em 01/01/2027 às 11:24 UTC por GitHub Actions.</sub>
 <!-- AUTO-PROFILE:END -->
 
 ## 🚀 Projetos
